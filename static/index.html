@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Maxillian AI phone and conversation assistant">
+  <title>Maxillian — AI Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="Maxillian home"><span class="brand-icon">M</span><span>maxillian</span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#assistant"><span>✦</span> AI assistant</a>
+        <a class="nav-link" href="#phone"><span>◉</span> Phone setup</a>
+        <a class="nav-link" href="#privacy"><span>◇</span> Privacy</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="avatar">EM</span><span><b>Personal workspace</b><small>Assistant dashboard</small></span><span class="more">···</span></div>
+    </aside>
+
+    <main id="overview">
+      <header class="topbar"><div class="crumb">Workspace <span>/</span> Overview</div><div class="topbar-right"><span class="status-dot"></span><span id="serviceStatus">Checking services…</span><button class="icon-button" aria-label="Notifications">♧</button></div></header>
+      <section class="welcome">
+        <div><p class="eyebrow">YOUR EVERYDAY CALL COMPANION</p><h1>Good day. How can I help?</h1><p class="subhead">A calmer, safer way to handle conversations.</p></div>
+        <div class="welcome-mark" aria-hidden="true">✦</div>
+      </section>
+
+      <section class="stats" aria-label="Assistant status">
+        <article class="stat-card"><span class="stat-icon lilac">✦</span><div><span class="stat-label">AI assistant</span><strong id="aiStatus">Checking</strong><small>Azure OpenAI connection</small></div></article>
+        <article class="stat-card"><span class="stat-icon mint">◉</span><div><span class="stat-label">Phone connection</span><strong>Not connected</strong><small>Choose a telephony provider to enable calls</small></div></article>
+        <article class="stat-card"><span class="stat-icon peach">⌁</span><div><span class="stat-label">Privacy</span><strong>Private by default</strong><small>This starter does not save chat history</small></div></article>
+      </section>
+
+      <section class="main-grid">
+        <article class="panel assistant-panel" id="assistant">
+          <div class="panel-heading"><div><p class="eyebrow">MAXILLIAN AI</p><h2>Ask your assistant</h2></div><span class="online-badge"><i></i> Ready to chat</span></div>
+          <p class="panel-description">Ask for help preparing for a call, understanding a message, or getting general guidance. Avoid entering passwords, verification codes, or payment details.</p>
+          <div class="chat-window" id="chatWindow" aria-live="polite" aria-label="Conversation"><div class="message assistant-message"><span class="message-avatar">M</span><p>Hi, I’m Maxillian. What would you like help with?</p></div></div>
+          <form id="chatForm" class="composer"><label class="visually-hidden" for="messageInput">Message Maxillian</label><textarea id="messageInput" rows="1" maxlength="4000" placeholder="Write a message…" required></textarea><button class="send-button" type="submit" aria-label="Send message">↑</button></form>
+          <div class="composer-note">AI can make mistakes. Don’t share sensitive information.</div>
+        </article>
+
+        <aside class="right-column">
+          <article class="panel phone-panel" id="phone"><div class="phone-illustration">◉</div><p class="eyebrow">PHONE ASSISTANT</p><h2>Connect your phone</h2><p>Phone calls are not active yet. Connect a telephony provider to enable real inbound or outbound calls.</p><a class="outline-button" href="#phone-setup">View setup requirements <span>→</span></a></article>
+          <article class="panel setup-panel" id="phone-setup"><div class="setup-title"><span class="setup-icon">✓</span><div><p class="eyebrow">NEXT STEP</p><h3>Choose a phone provider</h3></div></div><p>We need your preferred provider (for example Twilio or Vonage), deployment region, and a verified phone number before connecting live calls.</p><span class="setup-tag">No calls will be placed by this demo</span></article>
+        </aside>
+      </section>
+      <footer id="privacy"><span>Maxillian · AI phone assistant</span><span>Chat history stays in this browser session.</span></footer>
+    </main>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
